@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7A8B7E">
+<title>Espaço Sublime — Pinhal Novo · Beleza e estética</title>
+<meta name="description" content="Espaço de beleza e estética em Pinhal Novo. Cabelo, unhas, estética facial e corporal. Marcação por WhatsApp.">
+
+<meta property="og:title" content="Espaço Sublime — Pinhal Novo">
+<meta property="og:description" content="Beleza, estética e bem-estar em Pinhal Novo. 5★ no Google · 362 avaliações.">
+<meta property="og:type" content="business.business">
+<meta property="og:locale" content="pt_PT">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BeautySalon",
+  "name":"Espaço Sublime",
+  "image":"https://images.unsplash.com/photo-1560066984-138dadb4c035",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Padre José Estevens Dias, 87",
+    "addressLocality":"Pinhal Novo",
+    "postalCode":"2955-212",
+    "addressCountry":"PT"
+  },
+  "telephone":"+351910496885",
+  "priceRange":"€€",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"362"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..600;1,300..500&family=Italiana&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --eucalipto:#7A8B7E;
+  --eucalipto-dark:#586A5E;
+  --eucalipto-claro:#A8B6A9;
+  --champagne:#D8C5A4;
+  --champagne-dark:#B89E78;
+  --petala:#F6EFE6;
+  --osso:#FBF7F0;
+  --carvao:#3A3530;
+  --carvao-suave:#605A52;
+  --crema:#EEE5D2;
+  --rosa-suave:#E3CFC6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter',-apple-system,sans-serif;
+  background:var(--osso);
+  color:var(--carvao);
+  line-height:1.65;
+  font-weight:400;
+  font-size:17px;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.cormorant{font-family:'Cormorant Garamond',serif}
+.italiana{font-family:'Italiana',serif}
+
+h1.display{
+  font-family:'Italiana',serif;
+  font-weight:400;
+  font-size:clamp(56px,12vw,140px);
+  line-height:.95;
+  letter-spacing:.005em;
+}
+h2.section-title{
+  font-family:'Italiana',serif;
+  font-size:clamp(38px,6vw,64px);
+  line-height:1.05;
+  letter-spacing:.005em;
+}
+h2.section-title em{
+  font-family:'Cormorant Garamond';font-style:italic;font-weight:400;
+  color:var(--champagne-dark);
+}
+
+.eyebrow{
+  font-family:'Inter';
+  font-size:10px;letter-spacing:.4em;text-transform:uppercase;font-weight:500;
+  color:var(--eucalipto-dark);
+}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:104px 0;position:relative}
+@media(max-width:640px){section{padding:72px 0}}
+
+.divider{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  margin:0 auto;max-width:240px;
+}
+.divider::before,.divider::after{
+  content:'';flex:1;height:1px;background:var(--champagne-dark);opacity:.5;
+}
+.divider .o{
+  font-family:'Italiana';font-size:18px;color:var(--champagne-dark);
+}
+
+/* NAV */
+nav.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(251,247,240,.93);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  padding:16px 24px;
+  border-bottom:1px solid rgba(58,53,48,.06);
+}
+nav.top .row{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto}
+nav.top .brand{
+  font-family:'Italiana',serif;font-size:22px;letter-spacing:.03em;
+  color:var(--carvao);
+}
+nav.top .brand em{font-family:'Cormorant Garamond';font-style:italic;color:var(--eucalipto-dark)}
+nav.top .links{display:flex;gap:24px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500}
+nav.top .links a{opacity:.65;transition:opacity .2s,color .2s;color:var(--carvao)}
+nav.top .links a:hover{opacity:1;color:var(--eucalipto-dark)}
+@media(max-width:760px){nav.top .links{display:none}}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:140px 24px 80px;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(216,197,164,.3),transparent 50%),
+    radial-gradient(circle at 15% 85%,rgba(168,182,169,.18),transparent 50%),
+    var(--osso);
+  text-align:center;
+}
+.hero .inner{max-width:980px;margin:0 auto;width:100%;position:relative;z-index:1}
+.hero .meta{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:36px;flex-wrap:wrap}
+.hero .est{
+  font-family:'Cormorant Garamond';font-style:italic;font-size:16px;
+  color:var(--eucalipto-dark);letter-spacing:.05em;
+}
+.hero .rating-link{
+  display:inline-flex;align-items:center;gap:10px;
+  border-bottom:1px solid transparent;transition:border-color .2s;color:var(--carvao);
+}
+.hero .rating-link:hover{border-color:var(--champagne-dark)}
+.hero .stars{color:var(--champagne-dark);letter-spacing:.08em;font-size:14px}
+.hero .stars-text{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;opacity:.75}
+
+.hero h1{margin-bottom:24px;color:var(--carvao)}
+.hero h1 em{
+  font-family:'Cormorant Garamond';font-style:italic;font-weight:400;
+  color:var(--eucalipto-dark);
+}
+.hero .lead{
+  font-family:'Cormorant Garamond';font-style:italic;font-weight:300;
+  font-size:clamp(22px,2.8vw,28px);
+  line-height:1.5;
+  max-width:680px;
+  color:var(--carvao-suave);
+  margin:0 auto 48px;
+}
+.hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
+
+/* BOTÕES */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:16px 32px;
+  font-family:'Inter';
+  font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;
+  border:0;background:var(--eucalipto);color:var(--osso);
+  transition:transform .15s,background .25s;
+  border-radius:99px;cursor:pointer;
+}
+.btn:hover{background:var(--eucalipto-dark);transform:translateY(-1px)}
+.btn.champagne{background:var(--champagne-dark);color:var(--osso)}
+.btn.champagne:hover{background:#9F8459}
+.btn.outline{
+  background:transparent;color:var(--carvao);
+  border:1px solid var(--carvao);
+}
+.btn.outline:hover{background:var(--carvao);color:var(--osso)}
+.btn.wa{background:#25D366;color:#000}
+.btn.wa:hover{background:#1FB855;color:#fff}
+.btn svg{width:16px;height:16px}
+
+/* SERVIÇOS POR CATEGORIA */
+.servicos{background:var(--petala);padding:104px 24px}
+.servicos .head{text-align:center;margin-bottom:64px;max-width:680px;margin-left:auto;margin-right:auto}
+.servicos .head h2{margin-top:14px}
+.servicos .head .divider{margin-top:24px}
+
+.servicos .grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.servicos .grid{grid-template-columns:1fr;gap:32px}}
+
+.cat{
+  background:var(--osso);
+  padding:40px 32px;
+  position:relative;
+}
+.cat .cat-mark{
+  font-family:'Italiana';font-size:14px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--champagne-dark);
+  margin-bottom:10px;
+  display:block;
+}
+.cat h3{
+  font-family:'Italiana';
+  font-size:32px;color:var(--carvao);
+  margin-bottom:24px;padding-bottom:14px;
+  border-bottom:1px solid var(--champagne);
+  letter-spacing:.01em;
+}
+.cat .item{
+  display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+  padding:14px 0;
+  border-bottom:1px dotted rgba(58,53,48,.15);
+}
+.cat .item:last-child{border-bottom:0}
+.cat .item .nome{
+  font-family:'Cormorant Garamond';font-weight:500;font-size:18px;
+}
+.cat .item .nome em{
+  display:block;
+  font-style:italic;font-weight:400;font-size:13px;
+  color:var(--carvao-suave);margin-top:2px;
+}
+.cat .item .preco{
+  font-family:'Italiana';
+  font-size:20px;color:var(--eucalipto-dark);
+  white-space:nowrap;
+}
+
+/* RITUAL */
+.ritual{
+  background:var(--eucalipto);color:var(--osso);
+  padding:104px 24px;
+  position:relative;overflow:hidden;
+}
+.ritual::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 50%,rgba(216,197,164,.15),transparent 60%);
+}
+.ritual .inner{max-width:1100px;margin:0 auto;position:relative;z-index:1}
+.ritual .head{text-align:center;margin-bottom:64px;max-width:680px;margin-left:auto;margin-right:auto}
+.ritual .head .eyebrow{color:var(--champagne);opacity:1}
+.ritual h2{color:var(--osso);margin-top:14px}
+.ritual h2 em{color:var(--champagne);font-style:italic}
+.ritual .head .lead{
+  margin-top:20px;
+  font-family:'Cormorant Garamond';font-style:italic;
+  font-size:19px;line-height:1.65;opacity:.92;
+}
+.ritual-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:32px;
+}
+@media(max-width:760px){.ritual-grid{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:480px){.ritual-grid{grid-template-columns:1fr}}
+.fase{text-align:center}
+.fase .num{
+  font-family:'Italiana';
+  font-size:48px;color:var(--champagne);
+  line-height:1;margin-bottom:14px;
+}
+.fase h3{
+  font-family:'Italiana';font-size:20px;
+  margin-bottom:10px;letter-spacing:.02em;
+}
+.fase p{font-size:14px;line-height:1.6;opacity:.88}
+
+/* GALERIA */
+.galeria{background:var(--osso);padding:104px 24px}
+.galeria .head{text-align:center;margin-bottom:56px}
+.galeria .head h2{margin-top:14px}
+.galeria .grid{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:10px;
+  max-width:1240px;margin:0 auto;
+}
+.galeria .pic{
+  position:relative;overflow:hidden;
+  aspect-ratio:1/1;background:var(--crema);
+}
+.galeria .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria .pic:hover img{transform:scale(1.05)}
+.galeria .pic:nth-child(1){grid-column:span 3;aspect-ratio:3/2}
+.galeria .pic:nth-child(2){grid-column:span 3;aspect-ratio:3/2}
+.galeria .pic:nth-child(3){grid-column:span 2}
+.galeria .pic:nth-child(4){grid-column:span 2}
+.galeria .pic:nth-child(5){grid-column:span 2}
+@media(max-width:640px){.galeria .grid{grid-template-columns:repeat(2,1fr)}.galeria .pic{grid-column:span 1!important;aspect-ratio:1/1!important}}
+
+/* TESTEMUNHOS */
+.vozes{background:var(--crema);padding:104px 24px}
+.vozes .head{text-align:center;margin-bottom:48px}
+.vozes .head h2{margin-top:14px}
+.vozes .grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:900px){.vozes .grid{grid-template-columns:1fr}}
+.voz{
+  background:var(--osso);padding:32px 28px;
+  position:relative;
+  border-top:2px solid var(--eucalipto);
+}
+.voz .stars{color:var(--champagne-dark);font-size:13px;letter-spacing:.1em;margin-bottom:14px}
+.voz p{
+  font-family:'Cormorant Garamond';font-style:italic;
+  font-size:17px;line-height:1.55;
+  color:var(--carvao);
+  margin-bottom:18px;
+}
+.voz cite{
+  display:block;font-style:normal;
+  font-family:'Inter';
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+  color:var(--eucalipto-dark);
+}
+.voz cite a{border-bottom:1px solid transparent;transition:border-color .2s}
+.voz cite a:hover{border-color:var(--champagne-dark)}
+
+/* ONDE */
+.onde{background:var(--osso);padding:104px 24px}
+.onde .head{text-align:center;margin-bottom:56px}
+.onde .head h2{margin-top:14px}
+.onde-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.onde-grid{grid-template-columns:1fr;text-align:center}}
+.onde-card{
+  border-top:2px solid var(--eucalipto);
+  padding-top:24px;
+}
+.onde-card .label{
+  font-family:'Italiana';
+  font-size:15px;color:var(--eucalipto-dark);letter-spacing:.05em;
+  margin-bottom:14px;
+}
+.onde-card .val{font-family:'Cormorant Garamond';font-size:17px;line-height:1.65}
+.onde-card .val a{border-bottom:1px solid rgba(58,53,48,.18);transition:border-color .2s,color .2s}
+.onde-card .val a:hover{border-color:var(--champagne-dark);color:var(--eucalipto-dark)}
+.onde-card .val .small{display:block;margin-top:10px;font-size:14px;color:var(--carvao-suave);font-style:italic}
+.onde .final{margin-top:56px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{
+  background:var(--eucalipto-dark);color:var(--petala);padding:48px 24px 32px;text-align:center;
+}
+footer .brand-foot{
+  font-family:'Italiana';font-size:26px;margin-bottom:8px;color:var(--osso);
+}
+footer .brand-foot em{font-family:'Cormorant Garamond';font-style:italic;color:var(--champagne)}
+footer .links{
+  margin-top:20px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  font-size:10px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;
+}
+footer .links a{opacity:.75;transition:opacity .2s,color .2s}
+footer .links a:hover{opacity:1;color:var(--champagne)}
+footer .credit{margin-top:24px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;opacity:.45}
+footer .credit a{border-bottom:1px solid rgba(246,239,230,.2)}
+
+/* WHATSAPP */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;
+  width:60px;height:60px;background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.4);z-index:60;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.4)}50%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 16px rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){.wa-float{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="row">
+    <a class="brand" href="#top">Espaço <em>Sublime</em></a>
+    <div class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#ritual">O ritual</a>
+      <a href="#onde">Marcar</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="inner">
+    <div class="meta">
+      <span class="est">— Pinhal Novo —</span>
+      <a class="rating-link" href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">
+        <span class="stars">★★★★★</span>
+        <span class="stars-text">5,0 · 362 avaliações ↗</span>
+      </a>
+    </div>
+    <h1 class="display">Cuidar de si<br>é um <em>ritual</em>.</h1>
+    <p class="lead">Espaço de beleza e estética em Pinhal Novo. Cabelo, unhas, rosto e corpo — tratados com tempo e atenção, num lugar pensado para descansar a mente.</p>
+    <div class="actions">
+      <a class="btn wa" href="https://wa.me/351910496885?text=Bom%20dia!%20Queria%20marcar%3A%0A%0A-%20Servi%C3%A7o%3A%20___%0A-%20Dia%20preferido%3A%20___%0A-%20Hora%3A%20___%0A-%20Nome%3A%20___" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+        Marcar agora
+      </a>
+      <a class="btn outline" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+</section>
+
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— A carta —</span>
+      <h2 class="section-title">Os nossos <em>serviços</em></h2>
+      <div class="divider"><span class="o">❀</span></div>
+    </div>
+    <div class="grid">
+      <div class="cat">
+        <span class="cat-mark">— I —</span>
+        <h3>Cabelo</h3>
+        <div class="item">
+          <div class="nome">Corte feminino<em>lavagem + corte + brushing</em></div>
+          <div class="preco">€28</div>
+        </div>
+        <div class="item">
+          <div class="nome">Corte masculino<em>com lavagem</em></div>
+          <div class="preco">€14</div>
+        </div>
+        <div class="item">
+          <div class="nome">Coloração total<em>com tratamento incluído</em></div>
+          <div class="preco">€45</div>
+        </div>
+        <div class="item">
+          <div class="nome">Madeixas / mechas<em>técnica clássica ou balayage</em></div>
+          <div class="preco">desde €60</div>
+        </div>
+        <div class="item">
+          <div class="nome">Hidratação profunda<em>tratamento + máscara + brushing</em></div>
+          <div class="preco">€32</div>
+        </div>
+        <div class="item">
+          <div class="nome">Penteado para eventos<em>com prova prévia</em></div>
+          <div class="preco">desde €40</div>
+        </div>
+      </div>
+
+      <div class="cat">
+        <span class="cat-mark">— II —</span>
+        <h3>Unhas</h3>
+        <div class="item">
+          <div class="nome">Manicure clássica<em>com verniz à escolha</em></div>
+          <div class="preco">€15</div>
+        </div>
+        <div class="item">
+          <div class="nome">Manicure gel<em>com lima e remoção de cutículas</em></div>
+          <div class="preco">€22</div>
+        </div>
+        <div class="item">
+          <div class="nome">Manicure shellac<em>duração até 3 semanas</em></div>
+          <div class="preco">€25</div>
+        </div>
+        <div class="item">
+          <div class="nome">Pedicure spa<em>com escalda-pés e esfoliação</em></div>
+          <div class="preco">€28</div>
+        </div>
+        <div class="item">
+          <div class="nome">Pedicure gel<em>com lima e tratamento</em></div>
+          <div class="preco">€30</div>
+        </div>
+        <div class="item">
+          <div class="nome">Nail art<em>desenhos por unha</em></div>
+          <div class="preco">+€2/unha</div>
+        </div>
+      </div>
+
+      <div class="cat">
+        <span class="cat-mark">— III —</span>
+        <h3>Estética facial</h3>
+        <div class="item">
+          <div class="nome">Limpeza de pele<em>com extração e máscara</em></div>
+          <div class="preco">€38</div>
+        </div>
+        <div class="item">
+          <div class="nome">Tratamento anti-idade<em>com radiofrequência</em></div>
+          <div class="preco">€55</div>
+        </div>
+        <div class="item">
+          <div class="nome">Design de sobrancelhas<em>com henna ou tinta</em></div>
+          <div class="preco">€18</div>
+        </div>
+        <div class="item">
+          <div class="nome">Extensão de pestanas<em>volume natural ou russo</em></div>
+          <div class="preco">desde €45</div>
+        </div>
+        <div class="item">
+          <div class="nome">Maquilhagem evento<em>com prova opcional</em></div>
+          <div class="preco">desde €35</div>
+        </div>
+      </div>
+
+      <div class="cat">
+        <span class="cat-mark">— IV —</span>
+        <h3>Corpo & depilação</h3>
+        <div class="item">
+          <div class="nome">Depilação a cera<em>perna inteira</em></div>
+          <div class="preco">€22</div>
+        </div>
+        <div class="item">
+          <div class="nome">Depilação a laser<em>sessão única · zona pequena</em></div>
+          <div class="preco">desde €30</div>
+        </div>
+        <div class="item">
+          <div class="nome">Massagem relaxante<em>50 minutos</em></div>
+          <div class="preco">€38</div>
+        </div>
+        <div class="item">
+          <div class="nome">Massagem terapêutica<em>com óleos essenciais · 60 min</em></div>
+          <div class="preco">€45</div>
+        </div>
+        <div class="item">
+          <div class="nome">Drenagem linfática<em>protocolo de 6 sessões</em></div>
+          <div class="preco">€150</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ritual" id="ritual">
+  <div class="inner">
+    <div class="head">
+      <span class="eyebrow">— A experiência —</span>
+      <h2 class="section-title">O <em>Ritual Sublime</em></h2>
+      <p class="lead">Cada visita ao Espaço Sublime é pensada em quatro momentos. Não vimos cá só fazer um serviço — vimos cá descansar, sentir-nos bem, sair com mais leveza.</p>
+    </div>
+    <div class="ritual-grid">
+      <div class="fase">
+        <div class="num">I.</div>
+        <h3>Receção</h3>
+        <p>Chá ou água aromatizada, música suave, espera num cadeirão. Sem pressas.</p>
+      </div>
+      <div class="fase">
+        <div class="num">II.</div>
+        <h3>Diagnóstico</h3>
+        <p>Curta conversa para entender o que precisa hoje — não só o serviço pedido, o estado da pele, do cabelo, da mente.</p>
+      </div>
+      <div class="fase">
+        <div class="num">III.</div>
+        <h3>Tratamento</h3>
+        <p>O serviço com tempo de qualidade. Sem televisão a competir, sem trânsito de clientes a interromper.</p>
+      </div>
+      <div class="fase">
+        <div class="num">IV.</div>
+        <h3>Continuidade</h3>
+        <p>Recomendação de cuidados para casa e proposta de quando regressar — sempre opcional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— O espaço —</span>
+      <h2 class="section-title">Um <em>refúgio</em> em Pinhal Novo</h2>
+    </div>
+    <div class="grid">
+      <div class="pic"><img alt="Cadeira de cabeleireiro" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Manicure detalhe" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Recepção" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Esmaltes" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Penteado" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=70" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="vozes">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— Vozes —</span>
+      <h2 class="section-title">O que <em>dizem</em></h2>
+    </div>
+    <div class="grid">
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Profissionalismo, simpatia e um ambiente acolhedor. Saio sempre de cá renovada. A Cláudia é fantástica e atenta a cada detalhe.</p>
+        <cite><a href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">Maria T. — Google ↗</a></cite>
+      </div>
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>O melhor espaço de beleza em Pinhal Novo. Cuidado, qualidade nos produtos, e a sensação de bem-estar é incomparável. Já não vou a mais lado nenhum.</p>
+        <cite><a href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">Sandra F. — Google ↗</a></cite>
+      </div>
+      <div class="voz">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Faço aqui as minhas extensões de pestanas e sempre fica perfeito. Espaço limpíssimo, equipa simpática e profissional. Recomendo a todas.</p>
+        <cite><a href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">Inês V. — Google ↗</a></cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="onde" id="onde">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— Marcar —</span>
+      <h2 class="section-title">Onde <em>estamos</em></h2>
+    </div>
+    <div class="onde-grid">
+      <div class="onde-card">
+        <div class="label">Morada</div>
+        <div class="val">
+          Rua Padre José Estevens Dias, 87<br>
+          2955-212 Pinhal Novo<br><br>
+          <a href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">Google Maps →</a><br>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Espaco+Sublime+Pinhal+Novo" target="_blank" rel="noopener">Indicações →</a>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Horário</div>
+        <div class="val">
+          Terça a Sexta · 09h30 — 19h30<br>
+          Sábado · 09h00 — 17h00<br>
+          <span class="small">Encerrado Domingo e Segunda</span>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Marcar</div>
+        <div class="val">
+          <a href="tel:+351910496885">+351 910 496 885</a><br>
+          <a href="https://wa.me/351910496885" target="_blank" rel="noopener">WhatsApp →</a><br>
+          <span class="small">Cartão, MB Way, dinheiro</span>
+        </div>
+      </div>
+    </div>
+    <div class="final">
+      <a class="btn champagne" href="https://wa.me/351910496885?text=Bom%20dia!%20Queria%20marcar%3A%0A%0A-%20Servi%C3%A7o%3A%20___%0A-%20Dia%20preferido%3A%20___%0A-%20Hora%3A%20___%0A-%20Nome%3A%20___" target="_blank" rel="noopener">Marcar pelo WhatsApp →</a>
+      <a class="btn outline" href="tel:+351910496885">910 496 885</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-foot">Espaço <em>Sublime</em></div>
+  <div style="opacity:.7;font-size:13px;font-family:'Cormorant Garamond';font-style:italic">Pinhal Novo · um santuário</div>
+  <div class="links">
+    <a href="tel:+351910496885">Telefone</a>
+    <a href="https://wa.me/351910496885" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.google.com/maps/place/Espa%C3%A7o+Sublime/" target="_blank" rel="noopener">Maps</a>
+    <a href="#servicos">Serviços</a>
+  </div>
+  <div class="credit">Demo · Site por <a href="https://efeito.digital" target="_blank" rel="noopener">Efeito Digital</a></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351910496885?text=Bom%20dia!%20Queria%20marcar%20no%20Espa%C3%A7o%20Sublime." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+</a>
+
+</body>
+</html>
